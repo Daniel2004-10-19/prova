@@ -1,0 +1,6 @@
+site_name: "Pràctica 3: Mkdocs - Github Pages"
+theme:
+  name: material
+nav:
+  - Inici: index.md
+
